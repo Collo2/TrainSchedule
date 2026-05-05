@@ -1,0 +1,17 @@
+// I have solved the problem based on a problem set and solution set from DISPLIB
+
+I have 3 main Operations Running
+One - manual_check
+To ensure the data obtained from the problem and solution JSON file is valid
+
+Two- displib_verify
+To ensure that the model solution can be verified with the given displib verifier
+objective value = 4133
+
+Three - CP_SAT
+To try solve the problem using CP-SAT and check if its feasible
+In this case it is but no minimization is performed as I modelled it base on the solution
+//Do I use the solution set only or I can minimize to obtain a different objective value?
+
+//Do I have to model with other algorithms or solve another problem set?
+//Initially you had told me I need at least 10 contraints

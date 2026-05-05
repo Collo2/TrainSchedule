@@ -1,0 +1,10 @@
+//Loading the JSON Files
+def load_json(filename):
+
+//Groups operations that use the same resource together into a dict
+def group_by_resource(ops):
+
+//Creating a dict for the start times of the events
+"start_times[(train, operation)] = time"
+def load_solution_events(solution):
+
