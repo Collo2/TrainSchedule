@@ -1,17 +1,985 @@
-// I have solved the problem based on a problem set and solution set from DISPLIB
+I have been able to run and some of the solutions I obtained look like this
+I have some feasible solutions , some optimal
+I have also updated the objective value as shown in cp_sat.py
+I would like to request if I could just compare my solution to the displib one instead of creating a new gurobi model
 
-I have 3 main Operations Running
-One - manual_check
-To ensure the data obtained from the problem and solution JSON file is valid
+C:\Users\mburu\PycharmProjects\TrainSchedule\.venv\Scripts\python.exe C:\Users\mburu\PycharmProjects\TrainSchedule\model_verification.py
 
-Two- displib_verify
-To ensure that the model solution can be verified with the given displib verifier
-objective value = 4133
+==============================
+Processing problem: nor1_critical_0.json
+==============================
+Loaded 12 trains
+Loaded 559 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 4140
+Generated active events: 352
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2834.0
+Wall time: 300.1737436
+Generated 352 solution events
+Objective value: 4140
+Successful solves so far: 1
 
-Three - CP_SAT
-To try solve the problem using CP-SAT and check if its feasible
-In this case it is but no minimization is performed as I modelled it base on the solution
-//Do I use the solution set only or I can minimize to obtain a different objective value?
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_0_candidate_solution.json
 
-//Do I have to model with other algorithms or solve another problem set?
-//Initially you had told me I need at least 10 contraints
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (12 trains and 12 objective components).
+âœ“ - solution is feasible with objective value 4140.
+
+Official verification passed for nor1_critical_0.json
+
+==============================
+Processing problem: nor1_critical_1.json
+==============================
+Loaded 8 trains
+Loaded 420 operations
+CP-SAT status: OPTIMAL
+DISPLIB objective value: 2424
+Generated active events: 270
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1697.0
+Wall time: 62.8979032
+Generated 270 solution events
+Objective value: 2424
+Successful solves so far: 2
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_1_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (8 trains and 8 objective components).
+âœ“ - solution is feasible with objective value 2424.
+
+Official verification passed for nor1_critical_1.json
+
+==============================
+Processing problem: nor1_critical_2.json
+==============================
+Loaded 9 trains
+Loaded 457 operations
+CP-SAT status: OPTIMAL
+DISPLIB objective value: 3779
+Generated active events: 290
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2646.0
+Wall time: 157.9946749
+Generated 290 solution events
+Objective value: 3779
+Successful solves so far: 3
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_2_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (9 trains and 9 objective components).
+âœ“ - solution is feasible with objective value 3779.
+
+Official verification passed for nor1_critical_2.json
+
+==============================
+Processing problem: nor1_critical_3.json
+==============================
+Loaded 16 trains
+Loaded 796 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 12282
+Generated active events: 507
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 3042.0
+Wall time: 300.1162997
+Generated 507 solution events
+Objective value: 12282
+Successful solves so far: 4
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_3_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (16 trains and 16 objective components).
+âœ“ - solution is feasible with objective value 12282.
+
+Official verification passed for nor1_critical_3.json
+
+==============================
+Processing problem: nor1_critical_4.json
+==============================
+Loaded 4 trains
+Loaded 148 operations
+CP-SAT status: OPTIMAL
+DISPLIB objective value: 1508
+Generated active events: 98
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1086.0
+Wall time: 0.36293380000000003
+Generated 98 solution events
+Objective value: 1508
+Successful solves so far: 5
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_4_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (4 trains and 4 objective components).
+âœ“ - solution is feasible with objective value 1508.
+
+Official verification passed for nor1_critical_4.json
+
+==============================
+Processing problem: nor1_critical_5.json
+==============================
+Loaded 6 trains
+Loaded 288 operations
+CP-SAT status: OPTIMAL
+DISPLIB objective value: 2679
+Generated active events: 184
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1876.0
+Wall time: 7.4872424
+Generated 184 solution events
+Objective value: 2679
+Successful solves so far: 6
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_5_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (6 trains and 6 objective components).
+âœ“ - solution is feasible with objective value 2679.
+
+Official verification passed for nor1_critical_5.json
+
+==============================
+Processing problem: nor1_critical_6.json
+==============================
+Loaded 12 trains
+Loaded 549 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 4497
+Generated active events: 347
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2407.0
+Wall time: 300.119933
+Generated 347 solution events
+Objective value: 4497
+Successful solves so far: 7
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_6_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (12 trains and 12 objective components).
+âœ“ - solution is feasible with objective value 4497.
+
+Official verification passed for nor1_critical_6.json
+
+==============================
+Processing problem: nor1_critical_7.json
+==============================
+Loaded 10 trains
+Loaded 455 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 4145
+Generated active events: 290
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2300.0
+Wall time: 300.0917001
+Generated 290 solution events
+Objective value: 4145
+Successful solves so far: 8
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_7_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (10 trains and 10 objective components).
+âœ“ - solution is feasible with objective value 4145.
+
+Official verification passed for nor1_critical_7.json
+
+==============================
+Processing problem: nor1_critical_8.json
+==============================
+Loaded 10 trains
+Loaded 471 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 3851
+Generated active events: 298
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2121.0
+Wall time: 300.07350890000004
+Generated 298 solution events
+Objective value: 3851
+Successful solves so far: 9
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_8_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (10 trains and 10 objective components).
+âœ“ - solution is feasible with objective value 3851.
+
+Official verification passed for nor1_critical_8.json
+
+==============================
+Processing problem: nor1_critical_9.json
+==============================
+Loaded 12 trains
+Loaded 494 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 5495
+Generated active events: 311
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 3333.0
+Wall time: 300.1197086
+Generated 311 solution events
+Objective value: 5495
+Successful solves so far: 10
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_critical_9_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (12 trains and 12 objective components).
+âœ“ - solution is feasible with objective value 5495.
+
+Official verification passed for nor1_critical_9.json
+
+==============================
+Processing problem: nor1_full_0.json
+==============================
+Loaded 119 trains
+Loaded 6430 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 12618109
+Generated active events: 4002
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 3.0
+Wall time: 452.45588280000004
+Generated 4002 solution events
+Objective value: 12618109
+Successful solves so far: 11
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_0_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (119 trains and 119 objective components).
+âœ“ - solution is feasible with objective value 12618109.
+
+Official verification passed for nor1_full_0.json
+
+==============================
+Processing problem: nor1_full_1.json
+==============================
+Loaded 148 trains
+Loaded 7864 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 17716546
+Generated active events: 4876
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 0.0
+Wall time: 428.33195190000004
+Generated 4876 solution events
+Objective value: 17716546
+Successful solves so far: 12
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_1_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (148 trains and 148 objective components).
+âœ“ - solution is feasible with objective value 17716546.
+
+Official verification passed for nor1_full_1.json
+
+==============================
+Processing problem: nor1_full_2.json
+==============================
+Loaded 40 trains
+Loaded 2194 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 1283654
+Generated active events: 1380
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2249.0
+Wall time: 300.38188030000003
+Generated 1380 solution events
+Objective value: 1283654
+Successful solves so far: 13
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_2_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (40 trains and 40 objective components).
+âœ“ - solution is feasible with objective value 1283654.
+
+Official verification passed for nor1_full_2.json
+
+==============================
+Processing problem: nor1_full_3.json
+==============================
+Loaded 56 trains
+Loaded 3152 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 2734085
+Generated active events: 1980
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1.0
+Wall time: 300.70469330000003
+Generated 1980 solution events
+Objective value: 2734085
+Successful solves so far: 14
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_3_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (56 trains and 56 objective components).
+âœ“ - solution is feasible with objective value 2734085.
+
+Official verification passed for nor1_full_3.json
+
+==============================
+Processing problem: nor1_full_4.json
+==============================
+Loaded 89 trains
+Loaded 4927 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 7907513
+Generated active events: 3074
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 636.0
+Wall time: 301.82351140000003
+Generated 3074 solution events
+Objective value: 7907513
+Successful solves so far: 15
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_4_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (89 trains and 89 objective components).
+âœ“ - solution is feasible with objective value 7907513.
+
+Official verification passed for nor1_full_4.json
+
+==============================
+Processing problem: nor1_full_5.json
+==============================
+Loaded 129 trains
+Loaded 6863 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 14364039
+Generated active events: 4263
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 662.0
+Wall time: 309.1214976
+Generated 4263 solution events
+Objective value: 14364039
+Successful solves so far: 16
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_5_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (129 trains and 129 objective components).
+âœ“ - solution is feasible with objective value 14364039.
+
+Official verification passed for nor1_full_5.json
+
+==============================
+Processing problem: nor1_full_6.json
+==============================
+Loaded 147 trains
+Loaded 7730 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 17333370
+Generated active events: 4795
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 577.0
+Wall time: 411.905634
+Generated 4795 solution events
+Objective value: 17333370
+Successful solves so far: 17
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_6_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (147 trains and 147 objective components).
+âœ“ - solution is feasible with objective value 17333370.
+
+Official verification passed for nor1_full_6.json
+
+==============================
+Processing problem: nor1_full_7.json
+==============================
+Loaded 146 trains
+Loaded 7693 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 17229298
+Generated active events: 4772
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 0.0
+Wall time: 319.6738965
+Generated 4772 solution events
+Objective value: 17229298
+Successful solves so far: 18
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_7_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (146 trains and 146 objective components).
+âœ“ - solution is feasible with objective value 17229298.
+
+Official verification passed for nor1_full_7.json
+
+==============================
+Processing problem: nor1_full_8.json
+==============================
+Loaded 155 trains
+Loaded 8217 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 19980037
+Generated active events: 5098
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2.0
+Wall time: 460.65706950000003
+Generated 5098 solution events
+Objective value: 19980037
+Successful solves so far: 19
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_8_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (155 trains and 155 objective components).
+âœ“ - solution is feasible with objective value 19980037.
+
+Official verification passed for nor1_full_8.json
+
+==============================
+Processing problem: nor1_full_9.json
+==============================
+Loaded 151 trains
+Loaded 7968 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 18699995
+Generated active events: 4943
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 809.0
+Wall time: 469.71432630000004
+Generated 4943 solution events
+Objective value: 18699995
+Successful solves so far: 20
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor1_full_9_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (151 trains and 151 objective components).
+âœ“ - solution is feasible with objective value 18699995.
+
+Official verification passed for nor1_full_9.json
+
+==============================
+Processing problem: nor2_1.json
+==============================
+Loaded 23 trains
+Loaded 1750 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 313700
+Generated active events: 987
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1333.0
+Wall time: 300.6171632
+Generated 987 solution events
+Objective value: 313700
+Successful solves so far: 21
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor2_1_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (23 trains and 23 objective components).
+âœ“ - solution is feasible with objective value 313700.
+
+Official verification passed for nor2_1.json
+
+==============================
+Processing problem: nor2_2.json
+==============================
+Loaded 23 trains
+Loaded 1726 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 256847
+Generated active events: 983
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 18.0
+Wall time: 300.35140520000004
+Generated 983 solution events
+Objective value: 256847
+Successful solves so far: 22
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor2_2_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (23 trains and 23 objective components).
+âœ“ - solution is feasible with objective value 256847.
+
+Official verification passed for nor2_2.json
+
+==============================
+Processing problem: nor2_3.json
+==============================
+Loaded 23 trains
+Loaded 1560 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 253450
+Generated active events: 876
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1518.0
+Wall time: 300.2632496
+Generated 876 solution events
+Objective value: 253450
+Successful solves so far: 23
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor2_3_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (23 trains and 23 objective components).
+âœ“ - solution is feasible with objective value 253450.
+
+Official verification passed for nor2_3.json
+
+==============================
+Processing problem: nor2_4.json
+==============================
+Loaded 23 trains
+Loaded 1448 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 322885
+Generated active events: 824
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2031.0
+Wall time: 300.24166740000004
+Generated 824 solution events
+Objective value: 322885
+Successful solves so far: 24
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor2_4_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (23 trains and 23 objective components).
+âœ“ - solution is feasible with objective value 322885.
+
+Official verification passed for nor2_4.json
+
+==============================
+Processing problem: nor2_5.json
+==============================
+Loaded 23 trains
+Loaded 1448 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 104467
+Generated active events: 824
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 2348.0
+Wall time: 300.465207
+Generated 824 solution events
+Objective value: 104467
+Successful solves so far: 25
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor2_5_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (23 trains and 23 objective components).
+âœ“ - solution is feasible with objective value 104467.
+
+Official verification passed for nor2_5.json
+
+==============================
+Processing problem: nor3_1.json
+==============================
+Loaded 21 trains
+Loaded 1314 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 390094
+Generated active events: 847
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 765.0
+Wall time: 300.21581130000004
+Generated 847 solution events
+Objective value: 390094
+Successful solves so far: 26
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor3_1_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (21 trains and 21 objective components).
+âœ“ - solution is feasible with objective value 390094.
+
+Official verification passed for nor3_1.json
+
+==============================
+Processing problem: nor3_2.json
+==============================
+Loaded 22 trains
+Loaded 1325 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 159849
+Generated active events: 857
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1093.0
+Wall time: 300.2253473
+Generated 857 solution events
+Objective value: 159849
+Successful solves so far: 27
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor3_2_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (22 trains and 22 objective components).
+âœ“ - solution is feasible with objective value 159849.
+
+Official verification passed for nor3_2.json
+
+==============================
+Processing problem: nor3_3.json
+==============================
+Loaded 22 trains
+Loaded 1237 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 245305
+Generated active events: 797
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 1834.0
+Wall time: 300.19630670000004
+Generated 797 solution events
+Objective value: 245305
+Successful solves so far: 28
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor3_3_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (22 trains and 22 objective components).
+âœ“ - solution is feasible with objective value 245305.
+
+Official verification passed for nor3_3.json
+
+==============================
+Processing problem: nor3_4.json
+==============================
+Loaded 21 trains
+Loaded 1266 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 248853
+Generated active events: 820
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 553.0
+Wall time: 300.187789
+Generated 820 solution events
+Objective value: 248853
+Successful solves so far: 29
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor3_4_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (21 trains and 21 objective components).
+âœ“ - solution is feasible with objective value 248853.
+
+Official verification passed for nor3_4.json
+
+==============================
+Processing problem: nor3_5.json
+==============================
+Loaded 22 trains
+Loaded 1307 operations
+CP-SAT status: FEASIBLE
+DISPLIB objective value: 372956
+Generated active events: 845
+Extra headway buffer: 0
+Same-time safety gap: 1
+Best bound: 7.0
+Wall time: 300.2577908
+Generated 845 solution events
+Objective value: 372956
+Successful solves so far: 30
+
+Manual model check passed.
+Solution saved to: C:\Users\mburu\PycharmProjects\TrainSchedule\solution_set\nor3_5_candidate_solution.json
+
+Running official DISPLIB verifier...
+
+DISPLIB 2025 solution verification
+âœ“ - problem parsed successfully (22 trains and 22 objective components).
+âœ“ - solution is feasible with objective value 372956.
+
+Official verification passed for nor3_5.json
+
+==============================
+Processing problem: nor4_large_1.json
+==============================
+Loaded 365 trains
+Loaded 38125 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_large_1.json
+
+==============================
+Processing problem: nor4_large_2.json
+==============================
+Loaded 347 trains
+Loaded 36314 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_large_2.json
+
+==============================
+Processing problem: nor4_large_3.json
+==============================
+Loaded 171 trains
+Loaded 17221 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_large_3.json
+
+==============================
+Processing problem: nor4_large_4.json
+==============================
+Loaded 257 trains
+Loaded 26556 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_large_4.json
+
+==============================
+Processing problem: nor4_large_5.json
+==============================
+Loaded 204 trains
+Loaded 20911 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_large_5.json
+
+==============================
+Processing problem: nor4_small_1.json
+==============================
+Loaded 165 trains
+Loaded 17642 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_small_1.json
+
+==============================
+Processing problem: nor4_small_2.json
+==============================
+Loaded 168 trains
+Loaded 17907 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_small_2.json
+
+==============================
+Processing problem: nor4_small_3.json
+==============================
+Loaded 161 trains
+Loaded 16794 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_small_3.json
+
+==============================
+Processing problem: nor4_small_4.json
+==============================
+Loaded 157 trains
+Loaded 16034 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_small_4.json
+
+==============================
+Processing problem: nor4_small_5.json
+==============================
+Loaded 167 trains
+Loaded 17815 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor4_small_5.json
+
+==============================
+Processing problem: nor5_large_1.json
+==============================
+Loaded 346 trains
+Loaded 34064 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_large_1.json
+
+==============================
+Processing problem: nor5_large_2.json
+==============================
+Loaded 461 trains
+Loaded 46539 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_large_2.json
+
+==============================
+Processing problem: nor5_large_3.json
+==============================
+Loaded 457 trains
+Loaded 46151 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_large_3.json
+
+==============================
+Processing problem: nor5_large_4.json
+==============================
+Loaded 505 trains
+Loaded 50934 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_large_4.json
+
+==============================
+Processing problem: nor5_large_5.json
+==============================
+Loaded 396 trains
+Loaded 39393 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_large_5.json
+
+==============================
+Processing problem: nor5_small_1.json
+==============================
+Loaded 286 trains
+Loaded 28248 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_small_1.json
+
+==============================
+Processing problem: nor5_small_2.json
+==============================
+Loaded 271 trains
+Loaded 27029 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_small_2.json
+
+==============================
+Processing problem: nor5_small_3.json
+==============================
+Loaded 275 trains
+Loaded 27148 operations
+No feasible solution found.
+CP-SAT status: UNKNOWN
+No feasible solution found for nor5_small_3.json
+
+==============================
+Processing problem: nor5_small_4.json
+==============================
+Loaded 269 trains
+Loaded 26705 operations
+
